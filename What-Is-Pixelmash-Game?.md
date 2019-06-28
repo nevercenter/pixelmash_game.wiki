@@ -1,4 +1,4 @@
-See Pixelmash Game In Action: [https://youtu.be/bPXqmI-n62U](https://youtu.be/bPXqmI-n62U)
+First watch this YouTube clip of Pixelmash Game in action: [https://youtu.be/bPXqmI-n62U](https://youtu.be/bPXqmI-n62U)
 
 We've decided to start up a fun game project to work on as we develop Pixelmash ([nevercenter.com/pixelmash](nevercenter.com/pixelmash)), our pixel art/animation tool. Pixelmash Game (uh, working title) is a simple side-scrolling game drawing inspiration from some of our favorite series of the past few decades (Ghouls n Ghosts, Odin Sphere, Super Mario Bros). At the moment we're not aiming to make a full releasable game; our main goal is to develop and refine Pixelmash and give Pixelmash users the opportunity to collaborate on a fun project. We find that working on a real project brings out all sorts of ideas to make the tool better. Project updates may be a little irregular as this is not our primary focus, but we'll be sure to post new assets as they become available.
 
