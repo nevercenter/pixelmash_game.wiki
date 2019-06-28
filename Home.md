@@ -1,3 +1,9 @@
-Welcome to the pixelmash_game wiki!
+See Pixelmash Game In Action: [https://youtu.be/bPXqmI-n62U](https://youtu.be/bPXqmI-n62U)
 
-Here's a video of the game in action: [https://youtu.be/bPXqmI-n62U](https://youtu.be/bPXqmI-n62U)
+We've decided to start up a fun game project to work on as we develop Pixelmash ([nevercenter.com/pixelmash](nevercenter.com/pixelmash)), our pixel art/animation tool. Pixelmash Game (uh, working title) is a simple side-scrolling game drawing inspiration from some of our favorite series of the past few decades (Ghouls n Ghosts, Odin Sphere, Super Mario Bros). At the moment we're not aiming to make a full releasable game; our main goal is to develop and refine Pixelmash and give Pixelmash users the opportunity to collaborate on a fun project. We find that working on a real project brings out all sorts of ideas to make the tool better. Project updates may be a little irregular as this is not our primary focus, but we'll be sure to post new assets as they become available.
+
+WE ARE NOT ARTISTS. We're developers, so the art so far is on the programmer-y side. But that's part of the point: we have a lot of fun using Pixelmash, and we think others of all skill levels will too, so contribute whatever art you can, regardless of your experience level. Create new monsters or clouds or animations of existing elements or whatever and submit them either here via github or by emailing them to [pixelmash@nevercenter.com](mailto:pixelmash@nevercenter.com). Create or improve whatever you want and whatever you think would fit well within the style of this game!
+
+We plan on adding the Unity project code, but for now it's just art assets here.
+
+As you can see in the video above, we've already made some good progress. We've created a simple platformer in Unity with some custom physics in order to easily run our character around on curved surfaces (getting the movement right while standing on the turtle was trickier than it looks), with jumping and double-jumps. We've got in some projectiles which aren't shown yet. We've added a few key animated art assets made in Pixelmash, and we've made it so levels loop indefinitely ala Odin Sphere.
